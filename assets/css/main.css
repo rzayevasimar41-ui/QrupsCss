@@ -1,0 +1,153 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+header {
+  width: 100%;
+}
+header .headerTop {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+header .headerTop .container {
+  width: 60%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+header .headerTop .container .contact {
+  display: flex;
+  gap: 15px;
+}
+header .headerTop .container .contact span {
+  font-size: 16px;
+}
+header .headerTop .container .contact i {
+  color: red;
+}
+header .headerButtom {
+  display: flex;
+  justify-content: center;
+}
+header .headerButtom .container {
+  width: 60%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+header .headerButtom .container .logo h2 {
+  font-size: 40px;
+  font-weight: 900;
+  line-height: 48px;
+  font-family: "Mulish";
+}
+header .headerButtom .container .menu {
+  width: 60%;
+}
+header .headerButtom .container .menu nav ul {
+  display: flex;
+  justify-content: space-between;
+  list-style: none;
+}
+header .headerButtom .container .menu nav ul li a {
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 27px;
+  font-family: "Mulish";
+}
+
+#popular {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+#popular .container {
+  width: 70%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+#popular .container .headTop {
+  width: 50%;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+#popular .container .headTop span {
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 16px;
+  font-family: "Mulish";
+  color: rgb(128, 128, 128);
+}
+#popular .container .headTop h2 {
+  font-size: 40px;
+  font-weight: 900;
+  line-height: 48px;
+  font-family: "Mulish";
+}
+#popular .container .headTop p {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 27px;
+  color: rgb(128, 128, 128);
+}
+#popular .container .cards {
+  width: 100%;
+}
+#popular .container .cards .headCard {
+  padding: 20px 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-evenly;
+}
+#popular .container .cards .buttomCard {
+  width: 100%;
+  display: flex;
+  justify-content: space-evenly;
+}
+#popular .container .cards .card {
+  width: 40%;
+}
+#popular .container .cards .card img {
+  width: 90%;
+}
+#popular .container .cards .card .info {
+  width: 90%;
+  text-align: center;
+}
+#popular .container .cards .card .info p {
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 22px;
+  font-family: "Mulish";
+}
+#popular .container .cards .card .info .star span {
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 22px;
+}
+#popular .container .cards .card .info span {
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 18px;
+  color: rgb(128, 128, 128);
+}
+#popular .container .cards .card .buttons {
+  padding: 10px 0;
+  width: 90%;
+  gap: 10px;
+  display: flex;
+  justify-content: center;
+}
+#popular .container .cards .card .buttons button {
+  padding: 0px 7px;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 18px;
+}
